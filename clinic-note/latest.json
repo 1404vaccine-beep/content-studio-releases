@@ -1,7 +1,9 @@
 {
-  "version": "0.1.1-test",
-  "file": "ClinicNote.exe",
-  "sha256": "BE5C66E3FEEDE5198244D14267A4A4D137604877A336CDC78086EBEC1939979C",
-  "bytes": 37317632,
-  "sizeMb": 35.6
+    "version":  "0.1.2-test",
+    "file":  "ClinicNote.exe",
+    "sha256":  "D4E6C63F3364DD663A193B6F34994FF7CAEB578C5865A10EB792C78B47DE24FB",
+    "bytes":  37327360,
+    "sizeMb":  35.6,
+    "build":  "afc7a298572b4f30ab19c0f83e21a752",
+    "signature":  "KrIvqH3S6Yziv7Bw8JpuV8CTcU1JFUpXI8JqiHhAvbDPYSKkflzC+g38iWnUyQpXl63ZoUZ2BttZE/h7eN3EuAV1fkSc0aBFejFy4WaACLZ1Mwn9f8t3CqTDCpr63LlIcO1yD0FyEwPpjsPYOnNCbyAqfvsaIbwnLP9X9FwJD+6XCYbBNpnrcRc8P93J6z5cplHPR30rlK7RXaf5+JHkzPUKKd/AAwJjnK28+7VNj5avx1UvLGhonvefcwUp7aOJCeMhyzZRilc7mk1sQdJuuFi5y3rHVLf61zBRmYeWtdMzVqgA7naefsErePrkrGDNZ5nfSM1zhW1+hZZDPHa06Tr6r3v2lKfNsD8RFNRO3CVBzeKE6q7T4m+V5FQupvDgrQuCqTqt7ni/6Q8KnjB0dC0Vx5vHR/1n0WQVL4+h31TGxs1ziEpXBBYxl22TtaJUzh3Lh9z+m24RFdvj3WhCjUah+/y0RwudFSOXcmvoStkq1MXfVxai7AZOgL5NPSXQ"
 }
