@@ -1,9 +1,9 @@
 {
-    "version":  "0.1.12-test",
+    "version":  "0.1.13-test",
     "file":  "ClinicNote.exe",
-    "sha256":  "77D79101DF737107F89BB0A0E947F548C0756573BD4C1087B04DFACE4BCE275C",
-    "bytes":  37346816,
+    "sha256":  "DA16E3C891A27B96E12F656E11A219370F23448F0BD2022BF8543A4B2641C28D",
+    "bytes":  37349888,
     "sizeMb":  35.6,
-    "build":  "ed5c6c7ffcfe480ea9f5b7ab58a279a5",
-    "signature":  "pl8Ir+AHrpOFI2+qYywh69n61Kf0qbK2GEIAlOBG1NnA61dLBIwrsUhvBBYMsi1I864v6DlFQTd5nB31jDcaljTf+j1XcMZaM6PBd9n1JjfRlLoVAAzG7RTYZBNBhPDbQahI4Ilwg6B9BFBoOhvkkA59kQRqjZ5r9LWyoLikctZz9454n+TLXj/+Zbge4vcMMXtp+Xe7TEv8HA9qMxLBKMEtVfTolxVaAqAlVJn+bfMWzhqyo+UBnjg5KQqFxFA123MUr8DY1goDbbhgEuKKZGy7hdiXO8NWP9pvW0SQhsb9Ed9GWQFnZgZmwI1nM4TR1yi/MXfUW3ofo2PbId0E/nkgnFwW3mevuV+pJeuNnHYAHZtOpuCdT5lxxONH8lnJe4g2zIqc2fJtaWR6saCOwaHOyqlGk44Slxh9XIducMI1rZKVcM/VLyqd/jdkY0XL1zLh44HtPcsFqqkuDim7Waa18pEqa3E0umd0v/jIrrkhl86wmSeCkPqObiftN/bN"
+    "build":  "b366f68a2aa74af18eafedeb2dc21601",
+    "signature":  "EdsTM82dKf1pwKJBSc6lUwdHAy+HafRvYosJbq7KEFAJOC063csut5uum58zz5UUx4PtH8ueZUtJiy/7y45andZ2qTdtIm13dYPsNC9inT/eOQb6g/hRDT33yR109+hzFIrfLP4i3a+8mbJRF+9GKLLH6uq//+pUDTz82Xvtia1GbD1zX+MbAG4SERQRC671uX1PQWItmQ0Cy5IE76eioc2Teft78qYfAH+vzXkEq8rRxGfK6Kfb0Uhj2l5fI4eb0z5lx9ewUQ81PgQI31ARZllLZuQN4am022WlOY6RvdbiewuKSmuXlFqU9kn/QiHxIa5twUOMtg6zyYFwdvWggtNs1uvmlHroYnCAMTsigrIB+shRergrl+3hyTUblnWzoQhfdtXNyxOOJ804leCj/uv+JMjq8p9zQ/clq3SE3h8UIhRyO2pnZJdRiyNAuT7eJRf4ndzsaQmtLREQ6pXQu5THRnugC3bZ5yRH/Ls2GabXjai+mQ+QfHaCw00IJWqu"
 }
